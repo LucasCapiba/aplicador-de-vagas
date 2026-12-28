@@ -1,0 +1,13 @@
+# Dados pessoais nunca entram aqui
+.aplicador-de-vagas/
+perfil.md
+registro.md
+aprendizados.md
+*.pdf
+*.docx
+.env*
+
+node_modules/
+package-lock.json
+package.json
+.DS_Store

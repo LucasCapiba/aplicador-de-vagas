@@ -1,0 +1,12 @@
+{
+  "name": "aplicador-de-vagas",
+  "description": "Skill para procurar vagas e se candidatar em sites usados no Brasil.",
+  "owner": { "name": "LucasCapiba" },
+  "plugins": [
+    {
+      "name": "aplicador-de-vagas",
+      "source": "./",
+      "description": "Procura vagas de emprego e envia candidaturas em sites usados no Brasil."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "aplicador-de-vagas",
+  "description": "Procura vagas de emprego e envia candidaturas em sites usados no Brasil, respondendo só com o que é verdade no perfil da pessoa.",
+  "version": "0.1.0",
+  "author": { "name": "LucasCapiba" },
+  "repository": "https://github.com/LucasCapiba/aplicador-de-vagas",
+  "license": "MIT",
+  "keywords": ["emprego", "vagas", "candidatura", "gupy", "linkedin", "catho", "infojobs"]
+}
